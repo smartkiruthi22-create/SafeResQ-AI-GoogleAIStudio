@@ -1,0 +1,8 @@
+{
+  "name": "Remix SafeResQ AI",
+  "description": "SafeResQ AI – Intelligent Emergency Response Platform for local incident reporting, AI emergency guidance, sample disaster alerts, and India 112 emergency contacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
